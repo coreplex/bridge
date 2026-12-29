@@ -3,17 +3,12 @@
 namespace Coreplex\Bridge\Tests;
 
 use Coreplex\Bridge\Javascript;
-use PHPUnit_Framework_TestCase;
+use PHPUnit\Framework\TestCase;
 
-class BaseTest extends PHPUnit_Framework_TestCase
+abstract class BaseTest extends TestCase
 {
     public function javascript()
     {
-        return new Javascript();
-    }
-
-    public function testCommon()
-    {
-        //
+        return new Javascript;
     }
 }
